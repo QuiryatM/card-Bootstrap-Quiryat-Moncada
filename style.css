@@ -1,0 +1,22 @@
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 1rem;
+}
+
+.collapse p {
+  background-color: #35628f;
+  padding: 10px;
+  border-radius: 10px;
+}
