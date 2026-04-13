@@ -1,22 +1,25 @@
+body {
+  background: linear-gradient(to right, #bcc1d3, #bfbbc4);
+}
+
 .card {
   border-radius: 15px;
-  transition: transform 0.3s ease;
+  background: linear-gradient(to right, #96a4e5, #b091cf);
 }
 
 .card:hover {
   transform: scale(1.05);
 }
 
-.card-title {
-  font-weight: bold;
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin: 20px auto;
+  border-radius: 50%;
 }
 
-.card-text {
-  font-size: 1rem;
-}
-
-.collapse p {
-  background-color: #35628f;
-  padding: 10px;
-  border-radius: 10px;
+.btn {
+  margin: 5px;
+  border-color: black ;
 }
